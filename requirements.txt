@@ -1,0 +1,45 @@
+# ===============================================
+# Machine Learning Course - Yêu cầu thư viện
+# ===============================================
+# Phiên bản được PIN CỐ ĐỊNH (==) để mọi máy cài ra môi trường giống hệt nhau,
+# tránh tình trạng "máy mình chạy được, máy người khác lỗi".
+#
+# Đã kiểm thử trên Python 3.12.
+# Cài đặt:  pip install -r requirements.txt
+# (Hoặc dùng Docker — xem README để chạy không cần cài gì thủ công.)
+# ===============================================
+
+# --- Notebook ---
+marimo==0.23.6
+
+# --- Tính toán & xử lý dữ liệu (Phần 0 - Prerequisites) ---
+# Giữ numpy < 2.1 để tương thích với tensorflow 2.18
+numpy==2.0.2
+pandas==2.3.3
+scipy==1.14.1
+
+# --- Trực quan hoá ---
+matplotlib==3.10.9
+seaborn==0.13.2
+plotly==5.24.1
+
+# --- Machine Learning chính ---
+scikit-learn==1.5.2
+statsmodels==0.14.4
+
+# --- Boosting / Ensemble nâng cao ---
+xgboost==2.1.3
+lightgbm==4.5.0
+
+# --- Deep Learning (Phần 6) ---
+# PyTorch — framework chính cho khóa Deep Learning về sau.
+# Bản CPU cài trực tiếp như dưới. Nếu cần bản GPU (CUDA),
+# xem hướng dẫn tại https://pytorch.org/get-started/locally/
+torch==2.5.1
+torchvision==0.20.1
+# TensorFlow — dùng cho TensorBoard, TF Lite, tf.data, Keras 3
+tensorflow==2.18.0
+
+# --- Tiện ích ---
+joblib==1.4.2
+tqdm==4.67.1

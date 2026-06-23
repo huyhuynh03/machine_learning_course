@@ -1,0 +1,17 @@
+# ===============================================
+# Chạy khóa học chỉ với 1 lệnh:  docker compose up
+# Sau đó mở trình duyệt tại http://localhost:2718
+# ===============================================
+services:
+  ml-course:
+    build: .
+    image: ml-course:latest
+    container_name: ml-course
+    ports:
+      - "2718:2718"
+    volumes:
+      # Mount mã nguồn vào container: bạn sửa file ở máy -> phản ánh ngay,
+      # và notebook chỉnh trong trình duyệt cũng lưu ra máy thật.
+      - .:/app
+    stdin_open: true
+    tty: true

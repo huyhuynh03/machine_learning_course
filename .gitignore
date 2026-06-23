@@ -1,0 +1,54 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# ===== Môi trường ảo =====
+.venv/
+venv/
+env/
+ENV/
+
+# ===== Marimo =====
+# Cache phiên làm việc, sinh tự động khi chạy notebook
+__marimo__/
+
+# ===== Jupyter / IPython (nếu có) =====
+.ipynb_checkpoints/
+
+# ===== Dữ liệu & mô hình sinh ra khi chạy =====
+*.pkl
+*.joblib
+*.h5
+*.keras
+*.pt
+*.pth
+*.onnx
+data/raw/
+data/processed/
+outputs/
+logs/
+runs/
+
+# ===== IDE / Editor =====
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ===== Hệ điều hành =====
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===== Khác =====
+*.log
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/

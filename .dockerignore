@@ -1,0 +1,22 @@
+# Không đưa các thứ sau vào image để build nhanh & nhẹ
+.git/
+.gitignore
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+__marimo__/
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+outputs/
+logs/
+runs/
+README.md
+Dockerfile
+.dockerignore
+docker-compose.yml
